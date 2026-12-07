@@ -355,7 +355,7 @@
             } else if (diaSemana >= 1 && diaSemana <= 5) {
                 // Segunda a Sexta: Ligar 08:30 (510 min) e Desligar 18:30 (1110 min)
                 const inicioSegSexta = 8 * 60 + 30;  // 510 minutos
-                const fimSegSexta = 18 * 60 + 30;    // 1110 minutos
+                const fimSegSexta = 20 * 60;    // 1110 minutos
                 
                 if (minutosAtuais < inicioSegSexta || minutosAtuais >= fimSegSexta) {
                     deveDesligar = true;
